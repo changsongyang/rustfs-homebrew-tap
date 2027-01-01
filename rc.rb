@@ -13,19 +13,19 @@
 # limitations under the License.
 
 class Rc < Formula
-  VERSION = "0.1.3".freeze
+  VERSION = "0.1.41".freeze
   GITHUB_REPO = "rustfs/cli".freeze
   BINARIES = {
-    "macos-arm64" => "ebc2fa8d61c2557de0c6ac092755d547ea3e4df1eabb0e10976f596033cbfa37",
-    "macos-amd64" => "9547b5d97c2194b45ee4d403af13236a43f723f5606fe2a9e3419b65c615e587",
-    "linux-arm64" => "2ae7c40bdc45cbd424fa4ab7ae2191b81e4715bfa5b21b464ede4a9ef5bdc4e3",
-    "linux-amd64" => "9efd35757b37bfea552e45d8ffb1649dbc7854e1fe59f694ee6a63295d7693b3",
+    "macos-arm64" => "9e73e5664374ca23ffe31c71f84d331da8cef9ef372c5147ccaa14bb5237ca13",
+    "macos-amd64" => "d8a0cbea74c92cb89faa59ebbef19dafc1cd64f0123083e1bc725f8d35307a5f",
+    "linux-arm64" => "103d262bb3125523cbd1a009f00e0dd82870f87463adf6e054be8d9c53349f44",
+    "linux-amd64" => "f63716e4697c7448d42e1a39029464c446d6299619e5db0c0c6f3126b50f444b",
   }.freeze
 
   desc "A S3-compatible command-line client written in Rust."
   homepage "https://rustfs.com"
   url "https://github.com/#{GITHUB_REPO}/archive/refs/tags/v#{VERSION}.tar.gz"
-  sha256 "9e0e91a62cea2f825b1711afcda0e61071b7ee3e815ba9b9a40e772a15a2bea1"
+  sha256 "fefeee81cd022fabdcf83f17bc665f7aa00ec2bc0c5e8782b81d80e6f69fda11"
   license "Apache-2.0 or MIT"
 
   def install
